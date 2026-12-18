@@ -77,23 +77,3 @@ int main() {
 }
 
 
-
-
-
-
-
-
-
-
-
-
-printf("\nAnaliz -> Min Yogunluk: %d | Max Yogunluk: %d\n", *min, *max);
-    printf("Zayif Nokta / Bosluk Konumu (Satir, Sutun):\n");
-
-    for (int i = 0; i < SIZE; i++) {
-        for (int j = 0; j < SIZE; j++) {
-            if (ct->reconstruction[i][j] == *min) {
-                printf(" -> [%d][%d] (Deger: %d)\n", i, j, *min);
-            }
-        }
-    }
