@@ -18,3 +18,14 @@ This project simulates the basic working principle of a **Micro-CT** device on a
 ```bash
 gcc main.c -o micro_ct
 ./micro_ct
+
+1 1 1
+1 0 1
+1 1 1
+
+6 5 6
+5 4 5
+6 5 6
+
+Analysis -> Min Density: 4 | Max Density: 6
+Weak Spot: [1][1] (Value: 4)
